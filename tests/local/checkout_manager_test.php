@@ -18,6 +18,12 @@ namespace paygw_sofizpay\local;
 
 use paygw_sofizpay\api\client;
 
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_sofizpay\local\checkout_manager::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_sofizpay\local\webhook::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_sofizpay\api\client::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_sofizpay\gateway::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_sofizpay\event\payment_received::class)]
+#[\PHPUnit\Framework\Attributes\CoversClass(\paygw_sofizpay\event\payment_failed::class)]
 /**
  * Payments from start to delivery, with SofizPay's answers mocked.
  *
