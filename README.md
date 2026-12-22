@@ -18,6 +18,8 @@ A Moodle payment gateway for [SofizPay](https://sofizpay.com/business/pay), for 
 | Privacy API: payments exported and deleted | Done |
 | Refunds | From the SofizPay dashboard |
 
+![What the payer sees: the price in dinars, a phone number and one button to pay.](docs/screenshots/checkout.png)
+
 ## Set up
 
 1. Install the plugin in `payment/gateway/sofizpay` and finish the upgrade.
